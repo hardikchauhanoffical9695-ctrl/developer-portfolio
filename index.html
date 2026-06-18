@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hardik Chauhan | Developer Portfolio</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ==================== PRELOADER ==================== -->
+    <div id="preloader">
+        <div class="loader-content">
+            <h1>HC</h1>
+            <p>Initializing Portfolio...</p>
+        </div>
+    </div>
+
+    <!-- ==================== PARTICLE BACKGROUND ==================== -->
+    <canvas id="particles"></canvas>
+
+    <!-- ==================== CUSTOM CURSOR ==================== -->
+    <div class="cursor"></div>
+
+    <!-- ==================== SCROLL PROGRESS ==================== -->
+    <div id="progress-bar"></div>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span>HC</span>
+                <h2>Hardik Chauhan</h2>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#lokbharati">Lokbharti</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="clock-box">
+                <span id="time">00:00:00</span>
+                <small id="date">00/00/0000</small>
+            </div>
+
+            <div class="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero">
+
+        <!-- LEFT CONTENT -->
+        <div class="hero-left">
+
+            <p class="hello">👋 Hello, I'm</p>
+
+            <h1>
+                Hardik <br>
+                <span>Chauhan</span>
+            </h1>
+
+            <h2 class="typing">
+                <span id="typing-text"></span>
+            </h2>
+
+            <p class="hero-description">
+                Passionate B.Voc IT Student dedicated to building modern,
+                interactive and visually stunning digital experiences using
+                Pure HTML, CSS, JavaScript and Python.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">
+                    <i class="fa-solid fa-code"></i> View Projects
+                </a>
+
+                <!-- Resume link removed -->
+
+                <a href="#contact" class="btn third-btn">
+                    <i class="fa-solid fa-paper-plane"></i> Contact
+                </a>
+            </div>
+
+        </div>
+
+        <!-- CENTER TERMINAL -->
+        <div class="terminal-card">
+
+            <div class="terminal-header">
+                <span class="red"></span>
+                <span class="yellow"></span>
+                <span class="green"></span>
+
+                <p>developer_terminal.sh</p>
+            </div>
+
+            <div class="terminal-body">
+                <pre>
+> whoami
+Hardik Chauhan
+
+> education
+B.Voc Information Technology
+
+> stack
+HTML | CSS | JavaScript
+Python | C++ | MySQL
+GitHub | Frappe Framework
+
+> status
+Building Awesome Projects...
+<span class="blink">|</span>
+</pre>
+            </div>
+
+        </div>
+
+        <!-- RIGHT IMAGE -->
+        <div class="hero-right">
+
+            <div class="photo-ring">
+                <!-- Ahiya taro photo mukvano -->
+                <img src="WhatsApp Image 2026-06-18 at 8.43.33 PM.jpeg" alt="Profile Image">
+            </div>
+
+            <!-- Floating Tech Icons -->
+            <div class="floating html">
+                <i class="fa-brands fa-html5"></i>
+            </div>
+
+            <div class="floating css">
+                <i class="fa-brands fa-css3-alt"></i>
+            </div>
+
+            <div class="floating js">
+                <i class="fa-brands fa-js"></i>
+            </div>
+
+            <div class="floating python">
+                <i class="fa-brands fa-python"></i>
+            </div>
+
+            <div class="floating github">
+                <i class="fa-brands fa-github"></i>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==================== STATS ==================== -->
+
+    <section class="stats">
+
+        <div class="stat-card">
+            <h2 class="counter" data-target="12">0</h2>
+            <p>Projects</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 class="counter" data-target="18">0</h2>
+            <p>Certificates</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 class="counter" data-target="8">0</h2>
+            <p>Technologies</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 class="counter" data-target="500">0</h2>
+            <p>Coding Hours</p>
+        </div>
+
+    </section>
+
+    <!-- ==================== TECH STACK ==================== -->
+
+    <section id="skills" class="tech-stack">
+
+        <h2 class="section-title">
+            My Tech Stack
+        </h2>
+
+        <div class="tech-icons">
+
+            <div class="tech-item" data-skill="89%">
+                <i class="fa-brands fa-html5"></i>
+                <span>HTML</span>
+            </div>
+
+            <div class="tech-item" data-skill="78%">
+                <i class="fa-brands fa-css3-alt"></i>
+                <span>CSS</span>
+            </div>
+
+            <div class="tech-item" data-skill="82%">
+                <i class="fa-brands fa-js"></i>
+                <span>JavaScript</span>
+            </div>
+
+            <div class="tech-item" data-skill="87%">
+                <i class="fa-brands fa-python"></i>
+                <span>Python</span>
+            </div>
+
+            <div class="tech-item" data-skill="75%">
+                <i class="fa-solid fa-code"></i>
+                <span>C++</span>
+            </div>
+
+            <div class="tech-item" data-skill="80%">
+                <i class="fa-solid fa-database"></i>
+                <span>MySQL</span>
+            </div>
+
+            <div class="tech-item" data-skill="72%">
+                <i class="fa-solid fa-cube"></i>
+                <span>Frappe</span>
+            </div>
+
+            <div class="tech-item" data-skill="84%">
+                <i class="fa-brands fa-github"></i>
+                <span>GitHub</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+
+    <section id="about" class="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-container">
+
+            <div class="about-card">
+                <i class="fa-solid fa-lightbulb"></i>
+                <h3>Creative Developer</h3>
+                <p>I love building unique and interactive web experiences.</p>
+            </div>
+
+            <div class="about-card">
+                <i class="fa-solid fa-rocket"></i>
+                <h3>Fast Learner</h3>
+                <p>Continuously learning modern technologies and frameworks.</p>
+            </div>
+
+            <div class="about-card">
+                <i class="fa-solid fa-laptop-code"></i>
+                <h3>Problem Solver</h3>
+                <p>Passionate about solving real-world problems with code.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==================== LOKBHARATI LIFE ==================== -->
+
+    <section id="lokbharati" class="lokbharati">
+
+        <h2 class="section-title">My Lokbharati Life</h2>
+
+        <div class="lokbharati-content">
+            <p>I am currently pursuing my studies at Lokbharati University for Rural Innovation.</p>
+
+            <p>Lokbharati has provided me with an environment that encourages practical learning, innovation, teamwork
+                and personal growth.</p>
+
+            <p>Through my academic journey at Lokbharati, I continue to develop technical skills, leadership qualities
+                and a commitment to contributing positively to society through technology and innovation.</p>
+        </div>
+
+    </section>
+
+    <!-- ==================== LIFE AT LOKBHARATI ==================== -->
+
+    <section id="life-lokbharati" class="life-lokbharati">
+
+        <h2 class="section-title">Life At Lokbharati</h2>
+
+        <div class="video-container">
+            <iframe width="100%" height="600" src="https://www.youtube.com/embed/nIEythhVSnk"
+                title="Lokbharati Sanosara - Guru Drone" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+
+    <section id="projects" class="projects">
+
+        <h2 class="section-title">Featured Projects</h2>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <h3>Developer Portfolio</h3>
+                <p>Premium futuristic portfolio built using HTML, CSS & JS.</p>
+                <button>Live Demo</button>
+            </div>
+
+            <div class="project-card">
+                <h3>Python Management System</h3>
+                <p>Desktop application for managing student data.</p>
+                <button>View Project</button>
+            </div>
+
+            <div class="project-card">
+                <h3>Weather App</h3>
+                <p>Real-time weather application using APIs.</p>
+                <button>Live Demo</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==================== EDUCATION ==================== -->
+
+    <section id="education" class="education">
+
+        <h2 class="section-title">My Journey</h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <h3>2024</h3>
+                <p>Started B.Voc IT.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>2025</h3>
+                <p>Learned Python & Web Development.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>2026</h3>
+                <p>Building Premium Developer Portfolio.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+
+    <section id="contact" class="contact">
+
+        <h2 class="section-title">Let's Connect</h2>
+
+        <form>
+
+            <input type="text" placeholder="Your Name">
+
+            <input type="email" placeholder="Your Email">
+
+            <textarea rows="6" placeholder="Write your message..."></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+        <div class="social-icons">
+
+            <a href="https://github.com/hardikchauhanoffical9695-ctrl" target="_blank">
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/hardik-chauhan-70732a383?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                target="_blank">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a href="https://www.instagram.com/mr_rajputana_boy_8352?igsh=MnFwYWJicjd3emc4" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="https://www.facebook.com/share/17X1rfpgMZ/" target="_blank">
+                <i class="fa-brands fa-facebook"></i>
+            </a>
+
+            <a href="tel:+91 9824408352">
+                <i class="fa-solid fa-phone"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+
+    <footer>
+
+        <h2>Hardik Chauhan</h2>
+
+        <p>
+            Designed & Developed with ❤️ using
+            Pure HTML • CSS • JavaScript
+        </p>
+
+        <p class="copyright">
+            © 2026 All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
